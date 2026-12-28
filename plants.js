@@ -469,7 +469,7 @@ window.PLANTS = [
   {
     id: "costela",
     scientific: "Monstera deliciosa",
-    photo: "https://commons.wikimedia.org/wiki/Special:FilePath/New%20Monstera%20Deliciosa%20Leaf.jpg?width=960",
+    photo: "images/costela.jpg",
     emoji: "🌿", color: "#d7e5d4", pets: "toxic",
     environment: ["Sala","Quarto","Escritório"],
     light: ["indireta"],
