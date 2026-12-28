@@ -100,6 +100,14 @@ As imagens são creditadas aos seus respectivos autores, conforme as licenças d
 - **Licença:** [Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/)
 - **Alterações:** Redimensionada
 
+## Costela-de-adão — Monstera deliciosa
+
+- **Fotógrafo:** Kittykittymaomao
+- **Imagem:** New Monstera Deliciosa Leaf.jpg
+- **Fonte:** [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:New_Monstera_Deliciosa_Leaf.jpg)
+- **Licença:** [Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/)
+- **Alterações:** Redimensionada
+
 ## Aglaonema — Aglaonema commutatum
 
 - **Fotógrafo:** EL The Explorer
@@ -120,10 +128,6 @@ As fotografias abaixo são de autoria própria, produzidas para o projeto Raiz &
 - Figueira-lira — Ficus lyrata
 - Orquídea-borboleta — Phalaenopsis sp.
 - Samambaia-de-boston — Nephrolepis exaltata
-
-## Origem a confirmar
-
-- Costela-de-adão — Monstera deliciosa
 
 ## Imagens em domínio público (sem restrições)
 
