@@ -70,3 +70,15 @@ dialog{width:min(780px,calc(100% - 32px))}
   .dialog-photo{object-fit:contain}
   .dialog-text{overflow-y:auto;max-height:90vh}
 }
+/* Cabeçalho com idioma e leitura confortável no celular */
+@media(max-width:650px){
+  .nav{min-height:0;gap:10px;padding:12px 0}
+  .nav-cta{display:none}
+  .search-wrap input,.select-row select,.language-wrap select{font-size:16px}
+  .select-row label,.favorite-filter,.clear-button{font-size:14px}
+  .card-description,.detail-list p,.details-button{font-size:15px}
+  .card-meta span,.scientific,.pet-tag,.disclaimer,.modal-note,.footer-inner{font-size:13px}
+  .card-description,.detail-list p,.card-meta span,.scientific,.disclaimer{color:#5b6a5d}
+  .heart,.dialog-close{width:44px;height:44px}
+  .details-button{min-height:48px}
+}
