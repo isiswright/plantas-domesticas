@@ -22,13 +22,14 @@ A proposta busca tornar o conhecimento sobre jardinagem mais acessível, incenti
 
 ## 💻 Funcionalidades
 
-O sistema está sendo desenvolvido para oferecer:
+O sistema oferece:
 
 - **Catálogo de plantas:** apresentação de espécies com informações e imagens.
 - **Pesquisa:** localização de plantas pelo nome.
 - **Filtros personalizados:** seleção por ambiente, luminosidade e segurança para pets.
 - **Guia de cuidados:** informações sobre rega, iluminação e manutenção.
 - **Favoritos:** possibilidade de salvar plantas de interesse.
+- **Três idiomas:** português, inglês e espanhol, na interface e em todas as plantas.
 - **Design responsivo:** adaptação da interface para computadores, tablets e celulares.
 
 ## 🛠️ Tecnologias utilizadas
