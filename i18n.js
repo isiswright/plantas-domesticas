@@ -1,5 +1,4 @@
-/* Raiz & Lar — textos da interface em EN / ES. A chave é o texto em português.
-   Os textos das plantas ficam em plants.js. Carregue antes de app.js. */
+/Traducoes da pagina: menus, botoes e titulos em ingles e espanhol/
 window.UI_TEXT = {
   en: {
     "Ir para o catálogo": "Skip to catalog",
