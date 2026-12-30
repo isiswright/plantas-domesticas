@@ -1,6 +1,4 @@
 // Catálogo com dados validados nos sites ASPCA e no NC STATE EXTENSION.
-// Para adicionar uma planta: copie um bloco { ... }, troque o id e preencha pt, en e es.
-// environment usa sempre os nomes em português; light: indireta, baixa, direta; pets: safe, toxic.
 window.PLANTS = [
   {
     id: "clorofito",
